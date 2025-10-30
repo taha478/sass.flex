@@ -1,0 +1,21 @@
+ul {
+    display: $disP-fl;
+    margin-left:$nav-mar;
+    background-color:$nav-bg-color;
+    margin-top: $nav-mar-top;
+    margin-right:$nav-mar-right;
+}
+
+li {
+    list-style: $no;
+    padding: $pn;
+    font-size: $fn-size;
+    color: $fn-color;
+    transition: $tran ;
+}
+
+li:hover {
+    background-color: $fn-color;
+    color: black;
+    transition: $tran ;
+}

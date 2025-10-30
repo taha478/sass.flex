@@ -1,0 +1,21 @@
+#about {
+    width: $lfs;
+    background-color:$bg-about;
+    padding-left:$pad-a;
+    margin-top: $mar-l-a;
+    margin-left:$mar-t-a;
+}
+
+#my-img {
+    background-color:$more-imgs-c;
+    padding:$my-img-pad;
+    width: $my-img-width;
+    margin-bottom:$more-imgs-mar;
+}
+
+.more {
+    width: 80%;
+    background-color:$more-imgs-c;
+    margin-bottom: $more-imgs-mar;
+    padding:$more-imgs-p;
+}
